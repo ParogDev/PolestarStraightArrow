@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Polestar Straight Arrow
+## Notes: Polestar's arrow points straight at your objective while its walking route stays on the minimap and world map. Unofficial add-on to Polestar (/psa).
+## Author: ParogDev
+## Version: @project-version@
+## OptionalDeps: Polestar
+## SavedVariables: PolestarStraightArrowDB
+## X-Game: forever
+## X-Website: https://github.com/ParogDev/PolestarStraightArrow
+## X-License: MIT
+## IconTexture: Interface\Icons\Ability_Hunter_Pathfinding
+
+Logic.lua
+Core.lua
